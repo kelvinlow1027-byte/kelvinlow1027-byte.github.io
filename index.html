@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kelvin Low — Developer &amp; Digital Builder</title>
+  <meta name="description" content="Personal portfolio and homepage of Kelvin Low — building thoughtful web experiences, developer tools, and clean interfaces." />
+  <meta name="theme-color" content="#080a0f" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Ambient background layers -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="top">
+    <nav class="nav-container" aria-label="Primary navigation">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true">KL</span>
+        <span class="brand-text">kelvin.dev</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+        aria-label="Toggle navigation menu"
+      >
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-menu">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li>
+          <a
+            href="https://github.com/kelvinlow1027-byte"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="nav-cta"
+          >
+            GitHub
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M7 17L17 7M17 7H8M17 7V16" />
+            </svg>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Available for collaborations &amp; new projects</span>
+          </div>
+
+          <h1 class="hero-title">
+            Crafting fast, <span class="gradient-text">thoughtful</span> web experiences.
+          </h1>
+
+          <p class="hero-subtitle">
+            Hi, I’m <strong>Kelvin Low</strong> — a software developer focused on clean interfaces,
+            resilient front-end architecture, and practical developer tools.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              Explore Projects
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7" />
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric">
+              <span class="metric-value">15+</span>
+              <span class="metric-label">Shipped Projects</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric">
+              <span class="metric-value">99.9%</span>
+              <span class="metric-label">Performance Focus</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric">
+              <span class="metric-value">Open</span>
+              <span class="metric-label">Source Friendly</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-card glass-card reveal" aria-label="Developer profile card">
+          <div class="card-topbar">
+            <div class="window-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <span class="mono-tag">profile.json</span>
+          </div>
+
+          <div class="profile-summary">
+            <div class="avatar-ring" aria-hidden="true">
+              <span>KL</span>
+            </div>
+            <div>
+              <h2 class="profile-name">Kelvin Low</h2>
+              <p class="profile-role">Full-Stack &amp; UI Engineer</p>
+            </div>
+          </div>
+
+          <pre class="code-preview"><code><span class="tok-brace">{</span>
+  <span class="tok-key">"focus"</span>: <span class="tok-str">"Web Apps &amp; Design Systems"</span>,
+  <span class="tok-key">"stack"</span>: [<span class="tok-str">"TypeScript"</span>, <span class="tok-str">"React"</span>, <span class="tok-str">"Node.js"</span>],
+  <span class="tok-key">"craft"</span>: <span class="tok-str">"Speed, clarity &amp; accessibility"</span>,
+  <span class="tok-key">"github"</span>: <span class="tok-str">"@kelvinlow1027-byte"</span>
+<span class="tok-brace">}</span></code></pre>
+
+          <div class="card-footer-links">
+            <a href="https://github.com/kelvinlow1027-byte" target="_blank" rel="noopener noreferrer" class="mini-link">
+              GitHub Profile
+            </a>
+            <button type="button" class="mini-link copy-email-btn" data-email="hello@example.com">
+              Copy Email
+            </button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About & Skills -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">01 / About</span>
+          <h2 class="section-title">Bridging engineering rigor with visual craft</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="glass-card about-bio reveal">
+            <h3>How I work</h3>
+            <p>
+              I enjoy turning complex ideas into intuitive, fast-loading products. Whether
+              designing component libraries or shipping end-to-end web applications, I care deeply
+              about maintainability, subtle motion, and responsive ergonomics across every screen.
+            </p>
+            <p>
+              Outside of day-to-day builds, I experiment with micro-tools, automation scripts, and
+              modern CSS layouts that stay lightweight without sacrificing polish.
+            </p>
+          </div>
+
+          <div class="glass-card skills-card reveal">
+            <h3>Core Toolkit</h3>
+            <div class="skill-groups">
+              <div class="skill-group">
+                <span class="skill-group-label">Frontend</span>
+                <div class="pill-list">
+                  <span class="pill">HTML5 / Semantic UI</span>
+                  <span class="pill">CSS3 / Grid &amp; Flex</span>
+                  <span class="pill">JavaScript (ES2024)</span>
+                  <span class="pill">TypeScript</span>
+                  <span class="pill">React / Next.js</span>
+                </div>
+              </div>
+              <div class="skill-group">
+                <span class="skill-group-label">Backend &amp; Tooling</span>
+                <div class="pill-list">
+                  <span class="pill">Node.js</span>
+                  <span class="pill">REST &amp; GraphQL</span>
+                  <span class="pill">Git &amp; GitHub Actions</span>
+                  <span class="pill">Docker</span>
+                  <span class="pill">PostgreSQL</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header section-header-row reveal">
+          <div>
+            <span class="section-eyebrow">02 / Selected Work</span>
+            <h2 class="section-title">Featured Projects</h2>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button type="button" class="filter-btn" data-filter="web" role="tab" aria-selected="false">Web Apps</button>
+            <button type="button" class="filter-btn" data-filter="tools" role="tab" aria-selected="false">Dev Tools</button>
+            <button type="button" class="filter-btn" data-filter="ui" role="tab" aria-selected="false">UI Systems</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card glass-card reveal" data-category="web">
+            <div class="project-top">
+              <span class="project-badge">Web App</span>
+              <span class="mono-tag">2026</span>
+            </div>
+            <h3>Pulseboard Analytics</h3>
+            <p>
+              A lightweight real-time telemetry dashboard featuring keyboard-first navigation,
+              custom sparkline visualizations, and zero-lag filtering.
+            </p>
+            <ul class="tag-row" aria-label="Technologies used">
+              <li>TypeScript</li>
+              <li>Canvas API</li>
+              <li>WebSockets</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/kelvinlow1027-byte" target="_blank" rel="noopener noreferrer">Source Code →</a>
+              <a href="#contact">Request Demo →</a>
+            </div>
+          </article>
+
+          <article class="project-card glass-card reveal" data-category="tools">
+            <div class="project-top">
+              <span class="project-badge">Dev Tool</span>
+              <span class="mono-tag">2026</span>
+            </div>
+            <h3>SnapDeploy CLI</h3>
+            <p>
+              Zero-config static site preflight checker that audits accessibility, broken links,
+              and asset budgets before pushing to GitHub Pages.
+            </p>
+            <ul class="tag-row" aria-label="Technologies used">
+              <li>Node.js</li>
+              <li>CLI</li>
+              <li>GitHub Actions</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/kelvinlow1027-byte" target="_blank" rel="noopener noreferrer">Source Code →</a>
+              <a href="#contact">Documentation →</a>
+            </div>
+          </article>
+
+          <article class="project-card glass-card reveal" data-category="ui">
+            <div class="project-top">
+              <span class="project-badge">UI System</span>
+              <span class="mono-tag">2025</span>
+            </div>
+            <h3>Obsidian Glass Kit</h3>
+            <p>
+              An accessible dark-mode CSS token architecture and component showcase built with
+              native CSS custom properties and minimal runtime overhead.
+            </p>
+            <ul class="tag-row" aria-label="Technologies used">
+              <li>CSS Tokens</li>
+              <li>A11y</li>
+              <li>Vanilla JS</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/kelvinlow1027-byte" target="_blank" rel="noopener noreferrer">Source Code →</a>
+              <a href="#top">Live Style →</a>
+            </div>
+          </article>
+
+          <article class="project-card glass-card reveal" data-category="web">
+            <div class="project-top">
+              <span class="project-badge">Web App</span>
+              <span class="mono-tag">2025</span>
+            </div>
+            <h3>Markdown Notes Studio</h3>
+            <p>
+              Offline-ready browser workspace for drafting technical notes with instant live
+              preview, local storage sync, and one-click export.
+            </p>
+            <ul class="tag-row" aria-label="Technologies used">
+              <li>ES Modules</li>
+              <li>IndexedDB</li>
+              <li>PWA</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/kelvinlow1027-byte" target="_blank" rel="noopener noreferrer">Source Code →</a>
+              <a href="#contact">Learn More →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience / Highlights -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">03 / Journey</span>
+          <h2 class="section-title">Experience &amp; Focus</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item glass-card reveal">
+            <div class="timeline-meta">
+              <span class="mono-tag">2024 — Present</span>
+              <span class="timeline-place">Independent &amp; Open Source</span>
+            </div>
+            <h3>Software Engineer &amp; UI Builder</h3>
+            <p>
+              Designing and shipping modern web apps, static platforms, and workflow utilities with
+              a strong emphasis on clean codebases and sub-second page loads.
+            </p>
+          </article>
+
+          <article class="timeline-item glass-card reveal">
+            <div class="timeline-meta">
+              <span class="mono-tag">2022 — 2024</span>
+              <span class="timeline-place">Product Engineering</span>
+            </div>
+            <h3>Frontend Developer</h3>
+            <p>
+              Built reusable design system primitives, improved Lighthouse performance scores across
+              customer-facing portals, and partnered closely with product designers.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-panel glass-card reveal">
+          <div class="contact-info">
+            <span class="section-eyebrow">04 / Contact</span>
+            <h2 class="section-title">Let’s build something great</h2>
+            <p>
+              Have an idea, an open-source collaboration, or a project you’d like to discuss?
+              Send a message below or connect directly on GitHub.
+            </p>
+
+            <div class="contact-methods">
+              <button type="button" class="contact-chip copy-email-btn" data-email="hello@example.com">
+                <span>Email:</span>
+                <strong>hello@example.com</strong>
+                <span class="chip-action">Copy</span>
+              </button>
+              <a
+                href="https://github.com/kelvinlow1027-byte"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-chip"
+              >
+                <span>GitHub:</span>
+                <strong>github.com/kelvinlow1027-byte</strong>
+                <span class="chip-action">Open ↗</span>
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-row">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" placeholder="Your name" required />
+            </div>
+            <div class="form-row">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="you@domain.com" required />
+            </div>
+            <div class="form-row">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell me about your project..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+            <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="current-year"></span> Kelvin Low. Built with clean HTML, CSS &amp; JS.</p>
+      <div class="footer-links">
+        <a href="#top">Back to top ↑</a>
+        <a href="https://github.com/kelvinlow1027-byte/666" target="_blank" rel="noopener noreferrer">Repository</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
